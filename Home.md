@@ -17,18 +17,18 @@ Requirements:
 
 ### From source code
 
-wget https://github.com/coatrack/coatrack/archive/1.1.0.zip
+`wget https://github.com/coatrack/coatrack/archive/1.1.0.zip`
 
-unzip 1.1.0.zip
+`unzip 1.1.0.zip`
 
-mvn clean install -Dygg.mail.sender.user=[mail account, ex: pepe@gmail.com] -Dygg.mail.sender.password=[mail account password,ex:pepe1234]
+`mvn clean install -Dygg.mail.sender.user=[mail account, ex: pepe@gmail.com] -Dygg.mail.sender.password=[mail account password,ex:pepe1234]`
 
 ### Launch
 
 If you build from source
 
-java -jar spring-boot/admin/target/coatrack-admin-1.2.0.jar
+`java -jar spring-boot/admin/target/coatrack-admin-1.2.0.jar`
 
 ### How to generate an standalone deployment
 
-openssl pkcs12 -export -out keystore.pkcs12 -in fullchain.pem -inkey privkey.pem
+`openssl pkcs12 -export -out keystore.pkcs12 -in fullchain.pem -inkey privkey.pem`
