@@ -1,7 +1,7 @@
 # Coatrack
 
 ## Description
-blabalbalbla
+[Gunnar]
 
 ## Installation
 
