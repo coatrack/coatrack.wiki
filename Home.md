@@ -23,6 +23,11 @@ unzip 1.1.0.zip
 
 mvn clean install -Dygg.mail.sender.user=[mail account, ex: pepe@gmail.com] -Dygg.mail.sender.password=[mail account password,ex:pepe1234]
 
+### Launch
+
+If you build from source
+
+java -jar spring-boot/admin/target/coatrack-admin-1.2.0.jar
 
 ### How to generate an standalone deployment
 
