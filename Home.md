@@ -35,4 +35,4 @@ If you build from source
 sudo certbot certonly --standalone --preferred-challenges http -d coatrack.eu
 
 
-`openssl pkcs12 -export -out keystore.pkcs12 -in fullchain.pem -inkey privkey.pem`
+`openssl pkcs12 -export -in fullchain.pem -inkey privkey.pem -out keystore.p12 -name tomcat -CAfile chain.pem -caname root`
