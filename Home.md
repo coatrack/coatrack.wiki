@@ -29,4 +29,10 @@ If you build from source
 
 ### How to generate an standalone deployment
 
+### How to retrieve certificates
+
+
+sudo certbot certonly --standalone --preferred-challenges http -d coatrack.eu
+
+
 `openssl pkcs12 -export -out keystore.pkcs12 -in fullchain.pem -inkey privkey.pem`
