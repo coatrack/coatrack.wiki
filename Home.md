@@ -31,6 +31,7 @@ If you build from source
 
 ### How to retrieve certificates
 
+It is important to keep free the port 80. In our case, we have to disable apache2
 
 sudo certbot certonly --standalone --preferred-challenges http -d coatrack.eu
 
