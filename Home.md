@@ -1,5 +1,9 @@
 Welcome to the CoatRack Wiki!
 
+# If you want to try CoatRack
+
+Go to [CoatRack.eu](https://coatrack.eu)
+
 # What is CoatRack?
 
 CoatRack is an API gateway management framework that supports:
@@ -21,6 +25,7 @@ The following figure shows a typical architecture. The calls to a software servi
 
 # Guidelines
 
+* [Developer guidelines](CoatRack-Developer-Guidelines)
 
 ## Installation
 
