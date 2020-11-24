@@ -1,4 +1,6 @@
-# CoatRack
+Welcome to the CoatRack Wiki!
+
+# What is CoatRack?
 
 CoatRack is an API gateway management framework that supports:
 
@@ -10,6 +12,12 @@ CoatRack consists of:
 
 - Distributed, lightweight API gateways 
 - A centralized web application to generate and manage the API gateways.
+
+# Architecture Overview
+
+The following figure shows a typical architecture. The calls to a software service API are routed and logged by a custom CoatRack Gateway, which can be install in the service provider's local network. Configuration and statistics are accessible via the CoatRack website.
+
+![CoatRack architecture overview](https://coatrack.eu/images/coatrack-architecture-overview.png)
 
 # Guidelines
 
