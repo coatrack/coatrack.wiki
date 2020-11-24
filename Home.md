@@ -21,12 +21,6 @@ The following figure shows a typical architecture. The calls to a software servi
 
 # Guidelines
 
-## For Developers
-
-To build CoatRack, you need:
-
-* Maven
-* JDK
 
 ## Installation
 
