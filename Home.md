@@ -1,7 +1,24 @@
-# Coatrack
+# CoatRack
 
-## Description
-[In Progress]
+CoatRack is an API gateway management framework that supports:
+
+- Monitoring APIs calls
+- Authentication/Authorization of API calls
+- Monetization of APIs
+
+CoatRack consists of:
+
+- Distributed, lightweight API gateways 
+- A centralized web application to generate and manage the API gateways.
+
+# Guidelines
+
+## For Developers
+
+To build CoatRack, you need:
+
+* Maven
+* JDK
 
 ## Installation
 
