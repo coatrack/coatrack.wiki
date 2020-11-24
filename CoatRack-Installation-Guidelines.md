@@ -1,5 +1,5 @@
 
-# CoatRack Installation
+# How to install CoatRack on your own server
 
 ## Requirements:
 
