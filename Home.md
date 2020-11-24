@@ -1,8 +1,11 @@
 Welcome to the CoatRack Wiki!
 
+Here you can get some general information about CoatRack as well as specific guidelines for [Developers](CoatRack-Developer-Guidelines), for 
+[Installation](CoatRack-Installation-Guidelines) and [Administration](CoatRack-Administration-Guidelines).
+
 # Trying CoatRack
 
-If you want give CoatRack a try:
+If you want to give CoatRack a try:
  
 * Go to [CoatRack.eu](https://coatrack.eu)
 * Log in with your Github account
