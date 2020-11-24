@@ -16,4 +16,8 @@ To build CoatRack, you can use one of the build scripts in the root folder:
 
 # How to contribute
 
-[in progress]
+CoatRack is an open source project. You can contribute by:
+
+- creating issues in case you find bugs or have suggestions for improvement
+- create your own fork/branches and create pull requests for existing issues
+

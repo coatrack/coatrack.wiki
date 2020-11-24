@@ -1,8 +1,12 @@
 Welcome to the CoatRack Wiki!
 
-# If you want to try CoatRack
+# Trying CoatRack
 
-Go to [CoatRack.eu](https://coatrack.eu)
+If you want give CoatRack a try:
+ 
+* Go to [CoatRack.eu](https://coatrack.eu)
+* Log in with your Github account
+* Start one of the Tutorials 
 
 # What is CoatRack?
 
@@ -25,39 +29,7 @@ The following figure shows a typical architecture. The calls to a software servi
 
 # Guidelines
 
-* [Developer guidelines](CoatRack-Developer-Guidelines)
+* If you want to build CoatRack or contribute to its development, check out the [Developer Guidelines](CoatRack-Developer-Guidelines)
+* If you want to install CoatRack on your server, check out the [Installation Guidelines](CoatRack-Installation-Guidelines)
+* If you want to administrate your CoatRack installation, see the [Administration Guidelines](CoatRack-Administration-Guidelines)
 
-## Installation
-
-Requirements:
-
-* JRE 11
-* Postgres database
-* Apache
-* Cerbot
-* Git account
-* email and mail server 
-* The installation is based on Ubuntu 18
-
-### From source code
-
-`wget https://github.com/coatrack/coatrack/archive/1.1.0.zip`
-`unzip 1.1.0.zip`
-`mvn clean install -Dygg.mail.sender.user=[mail account, ex: pepe@gmail.com] -Dygg.mail.sender.password=[mail account password,ex:pepe1234]`
-
-### Launch
-
-If you build from source
-
-`java -jar spring-boot/admin/target/coatrack-admin-1.2.0.jar`
-
-### How to generate an standalone deployment
-
-### How to retrieve certificates
-
-It is important to keep free the port 80. In our case, we have to disable apache2
-
-sudo certbot certonly --standalone --preferred-challenges http -d coatrack.eu
-
-
-`openssl pkcs12 -export -in fullchain.pem -inkey privkey.pem -out keystore.p12 -name tomcat -CAfile chain.pem -caname root`

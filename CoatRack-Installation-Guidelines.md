@@ -25,6 +25,8 @@ If you build from source
 
 ## How to generate an standalone deployment
 
+[in progress]
+
 ## How to retrieve certificates
 
 It is important to keep free the port 80. In our case, we have to disable apache2
