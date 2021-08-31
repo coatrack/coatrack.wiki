@@ -15,7 +15,7 @@
 
 `wget https://github.com/coatrack/coatrack/archive/refs/tags/1.6.0.zip`
 
-`unzip 1.1.0.zip`
+`unzip 1.6.0.zip`
 
 `mvn clean install -Dygg.mail.sender.user=[mail account, ex: pepe@gmail.com] -Dygg.mail.sender.password=[mail account password,ex:pepe1234]`
 
