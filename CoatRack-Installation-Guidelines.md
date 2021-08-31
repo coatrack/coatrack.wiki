@@ -13,7 +13,7 @@
 
 ## From source code
 
-`wget https://github.com/coatrack/coatrack/archive/1.1.0.zip`
+`wget https://github.com/coatrack/coatrack/archive/refs/tags/1.6.0.zip`
 
 `unzip 1.1.0.zip`
 
