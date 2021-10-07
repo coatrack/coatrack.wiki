@@ -1,5 +1,7 @@
 # How to build CoatRack
 
+If you find any security vulnerabilities, please create an issue with the label security. Any sensitive information can be mailed to info@coatrack.eu including the issue number.
+
 As prerequisite to build CoatRack, you need:
 
 - JDK (Java Development Kit), Version 11
