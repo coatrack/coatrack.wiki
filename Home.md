@@ -3,6 +3,8 @@ Welcome to the CoatRack Wiki!
 Here you can get some general information about CoatRack as well as specific guidelines for [Developers](CoatRack-Developer-Guidelines), for 
 [Installation](CoatRack-Installation-Guidelines) and [Administration](CoatRack-Administration-Guidelines).
 
+If you find any security vulnerabilities, please create an issue with the label security. Any sensitive information can be mailed to info@coatrack.eu including the issue number.
+
 # Trying CoatRack
 
 If you want to give CoatRack a try:
