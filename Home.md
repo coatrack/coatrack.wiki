@@ -38,3 +38,26 @@ The following figure shows a typical architecture. The calls to a software servi
 * If you want to install CoatRack on your server, check out the [Installation Guidelines](CoatRack-Installation-Guidelines)
 * If you want to administrate your CoatRack installation, see the [Administration Guidelines](CoatRack-Administration-Guidelines)
 
+## Start CoatRack Web Application development purposes
+
+Scripts for building and running CoatRack are available in the root folder of the code base. To build CoatRack, use:
+
+```sh
+./build.sh 
+```
+
+To run your locally built CoatRack admin web application, use the following command (you also have the option to use a custom Spring profile by passing its name to the start script):
+
+```console
+./run-admin-application.sh [optional-spring-profile-name]
+```
+
+After starting up, the CoatRack web application will be accessible at `http://localhost:8080`.
+
+To create your personal custom Spring profile for CoatRack, please follow the instructions in the following template file:
+
+```
+spring-boot/admin/src/main/resources/application-private-TEMPLATE.yml
+```
+
+## 
